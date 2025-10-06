@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "titulo": "Comprar víveres",
+    "descripcion": "Leche, pan, huevos y frutas",
+    "estado": "pendiente"
+  },
+  {
+    "id": 2,
+    "titulo": "Estudiar JavaScript",
+    "descripcion": "Repasar template strings y fetch API",
+    "estado": "en progreso"
+  },
+  {
+    "id": 3,
+    "titulo": "Hacer ejercicio",
+    "descripcion": "30 minutos de cardio",
+    "estado": "completada"
+  },
+  {
+    "id": 4,
+    "titulo": "Ver la casa de los famosos",
+    "descripcion": "Apoyar a Abelito",
+    "estado": "completada"
+  }
+]
